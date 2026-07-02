@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MR.COFFEE | Order</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <h1>MR.COFFEE</h1>
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="rewards.html">Rewards</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="order.html">Order</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="order-page">
+    <section class="order-menu">
+      <h3>Select Items</h3>
+
+      <!-- Coffee and Pastries -->
+      <div class="menu-option"><span>Classic Latte (Rp 45.000)</span><button class="add-to-cart" data-name="Classic Latte" data-price="45000">Add</button></div>
+      <div class="menu-option"><span>Affogato (Rp 50.000)</span><button class="add-to-cart" data-name="Affogato" data-price="50000">Add</button></div>
+      <div class="menu-option"><span>Mocha (Rp 50.000)</span><button class="add-to-cart" data-name="Mocha" data-price="50000">Add</button></div>
+      <div class="menu-option"><span>Caramel Frappe (Rp 48.000)</span><button class="add-to-cart" data-name="Caramel Frappe" data-price="48000">Add</button></div>
+      <div class="menu-option"><span>Mocha Frappe (Rp 48.000)</span><button class="add-to-cart" data-name="Mocha Frappe" data-price="48000">Add</button></div>
+      <div class="menu-option"><span>Vanilla Frappe (Rp 48.000)</span><button class="add-to-cart" data-name="Vanilla Frappe" data-price="48000">Add</button></div>
+      <div class="menu-option"><span>Cold Brew (Rp 42.000)</span><button class="add-to-cart" data-name="Cold Brew" data-price="42000">Add</button></div>
+      <div class="menu-option"><span>Signature Black (Rp 42.000)</span><button class="add-to-cart" data-name="Signature Black" data-price="42000">Add</button></div>
+      <div class="menu-option"><span>Pour Over Coffee (Rp 42.000)</span><button class="add-to-cart" data-name="Pour Over Coffee" data-price="42000">Add</button></div>
+      <div class="menu-option"><span>Coffee Cinnamon Roll (Rp 28.000)</span><button class="add-to-cart" data-name="Coffee Cinnamon Roll" data-price="28000">Add</button></div>
+      <div class="menu-option"><span>Butter Croissant (Rp 25.000)</span><button class="add-to-cart" data-name="Butter Croissant" data-price="25000">Add</button></div>
+      <div class="menu-option"><span>Almond Croissant (Rp 28.000)</span><button class="add-to-cart" data-name="Almond Croissant" data-price="28000">Add</button></div>
+    </section>
+
+    <section class="order-form">
+      <h2>Order Your Coffee</h2>
+      <form id="orderForm">
+        <label>Name:<input type="text" id="name" /></label><br />
+        <label>Email:<input type="email" id="email" /></label><br />
+        <label>Address:<textarea id="address"></textarea></label><br />
+
+        <label>Add-ons:
+          <select id="addons">
+            <option value="">--Select--</option>
+            <option value="none">None</option>
+            <option value="extra-shot">Extra Shot</option>
+            <option value="soy-milk">Soy Milk</option>
+            <option value="vanilla">Vanilla Syrup</option>
+          </select>
+        </label><br />
+
+        <fieldset class="size-group">
+          <legend>Size:</legend>
+          <label><input type="radio" name="size" value="small" /> Small</label>
+          <label><input type="radio" name="size" value="medium" /> Medium</label>
+          <label><input type="radio" name="size" value="large" /> Large</label>
+        </fieldset><br />
+
+        <label><input type="checkbox" id="agree" /> I agree to the terms</label><br />
+
+        <div class="selected-items" id="selectedItems"></div>
+
+        <p><strong>Total Price:</strong> Rp <span id="totalPrice">0</span></p>
+
+        <button type="submit">Order</button>
+      </form>
+      <div id="formError" style="color:red; margin-top:10px;"></div>
+    </section>
+  </main>
+
+  <div id="checkoutPopup" class="hidden">
+    <h3>Thank you for your order!</h3>
+    <p id="orderSummaryText"></p>
+    <button id="closePopup">Close</button>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 MR.COFFEE. All rights reserved.</p>
+  </footer>
+
+
+  <script src="js/script.js"></script>
+</body>
+</html>

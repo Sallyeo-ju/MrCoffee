@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>MR.COFFEE | Rewards</title>
+        <link rel="stylesheet" href="css/styles.css" />
+    </head>
+    <body>
+        <header>
+ <nav>
+      <h1>MR.COFFEE</h1>
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="rewards.html">Rewards</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="order.html">Order</a>
+      </div>
+    </nav>
+        </header>
+       <main>
+    <section class="banner">
+        <img src="Images/coffeebeansss.webp" alt="Coffee">
+        <div class="banner-text">
+            <h2>Download the app, Claim your rewards!</h2>
+        </div>
+    </section>
+
+    <section class="download-apps">
+        <h2>Get Our App</h2>
+        <a href="#" class="btn">Download on Play Store</a>
+        <a href="#" class="btn">Download on App Store</a>
+    </section>
+      
+    <section class="reward-list">
+        <div class="reward-card">
+            <img src="Images/2cups.jpeg" alt="Promo 1">
+            <h3>buy one get one</h3>
+            <p>exactly as the title</p>
+            <button onclick="showDownloadPopup()">Get Promo</button>
+        </div>
+         <div class="reward-card">
+            <img src="Images/studentcard.jpeg" alt="Promo 2">
+            <h3>College deals</h3>
+            <p>bring your student card and get 20% off</p>
+            <button onclick="showDownloadPopup()">Get Promo</button>
+        </div>
+         <div class="reward-card">
+            <img src="Images/coldbrewcmback.jpg" alt="Promo 3">
+            <h3>Cold brew comeback</h3>
+            <p>Chill with us — 20% off Cold Brews all week</p>
+            <button onclick="showDownloadPopup()">Get Promo</button>
+        </div>
+         <div class="reward-card">
+            <img src="Images/bitedrink.webp" alt="Promo 4">
+            <h3>Brew & Bite</h3>
+            <p>drink + pastry = :)</p>
+            <button onclick="showDownloadPopup()">Get Promo</button>
+        </div>
+         <div class="reward-card">
+            <img src="Images/wednesday.jpg" alt="Promo 5">
+            <h3>Wacky Wednesday</h3>
+            <p>50% off non coffee drinks</p>
+            <button onclick="showDownloadPopup()">Get Promo</button>
+        </div>
+    </section>
+
+    <div id="popup" class="popup hidden">
+        <p>Download our app to redeem this reward.</p>
+        <button onclick="closePopup()">Close</button>
+    </div>
+</main>
+
+        <footer>
+            <p>&copy; 2025 MR.COFFEE. All rights reserved.</p>
+        </footer>
+    
+        <script src="js/script.js"></script>
+    </body>
+</html>

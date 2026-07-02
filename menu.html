@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MR.COFFEE | Menu</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+ <nav>
+      <h1>MR.COFFEE</h1>
+      <div class="nav-links">
+        <a href="home.html">Home</a>
+        <a href="rewards.html">Rewards</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Menu</a>
+        <a href="order.html">Order</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <div class="menu-bar">
+      <button onclick="filterMenu('all')">All</button>
+      <button onclick="filterMenu('espresso')">Espresso</button>
+      <button onclick="filterMenu('frappe')">Frappe</button>
+      <button onclick="filterMenu('brewed')">Brewed</button>
+      <button onclick="filterMenu('pastry')">Pastry</button>
+    </div>
+
+    <div class="menu-items" id="menuList">
+
+      <!-- Espresso -->
+      <div class="menu-card espresso">
+        <img src="Images/classic.webp" alt="Latte">
+        <h3>Classic Latte</h3>
+        <p>Rp 45.000</p>
+        <button class="btn" onclick="orderProduct('Classic Latte', 45000)">Order</button>
+
+      </div>
+
+      <div class="menu-card espresso">
+        <img src="Images/Affogato.webp" alt="Affogato">
+        <h3>Affogato</h3>
+        <p>Rp 50.000</p>
+        <button class="btn" onclick="orderProduct('Affogato', 50000)">Order</button>
+
+      </div>
+
+      <div class="menu-card espresso">
+        <img src="Images/mocha2.webp" alt="Mocha">
+        <h3>Mocha</h3>
+        <p>Rp 50.000</p>
+        <button class="btn" onclick="orderProduct('Mocha', 50000)">Order</button>
+
+      </div>
+
+      <!-- Frappe -->
+      <div class="menu-card frappe">
+        <img src="Images/cf.jpg" alt="Caramel Frappe">
+        <h3>Caramel Frappe</h3>
+        <p>Rp 48.000</p>
+        <button class="btn" onclick="orderProduct('Caramel Frappe', 48000)">Order</button>
+
+      </div>
+
+      <div class="menu-card frappe">
+        <img src="Images/mochafrap.webp" alt="mocha Frappe">
+        <h3>Mocha Frappe</h3>
+        <p>Rp 48.000</p>
+        <button class="btn" onclick="orderProduct('Mocha Frappe', 48000)">Order</button>
+
+      </div>
+
+      <div class="menu-card frappe">
+        <img src="Images/vanilafrap.jpg" alt="Vanilla Frappe">
+        <h3>Vanilla Frappe</h3>
+        <p>Rp 48.000</p>
+        <button class="btn" onclick="orderProduct('Vanilla Frappe', 48000)">Order</button>
+
+      </div>
+
+      <!-- Brewed -->
+      <div class="menu-card brewed">
+        <img src="Images/coldbrew.jpg" alt="Cold Brew">
+        <h3>Cold Brew</h3>
+        <p>Rp 42.000</p>
+        <button class="btn" onclick="orderProduct('Cold Brew', 42000)">Order</button>
+
+      </div>
+
+      <div class="menu-card brewed">
+        <img src="Images/sigblack2.webp" alt="Signature Black">
+        <h3>Signature black</h3>
+        <p>Rp 42.000</p>
+        <button class="btn" onclick="orderProduct('Signature Black', 42000)">Order</button>
+
+      </div>
+
+      <div class="menu-card brewed">
+        <img src="Images/pour.jpeg" alt="Pour over">
+        <h3>Pour over Coffee</h3>
+        <p>Rp 42.000</p>
+        <button class="btn" onclick="orderProduct('Pour Over', 42000)">Order</button>
+
+      </div>
+
+      <!-- Bread -->
+      <div class="menu-card pastry">
+        <img src="Images/bc.jpg" alt="Butter Croissant">
+        <h3>Butter Croissant</h3>
+        <p>Rp 25.000</p>
+        <button class="btn" onclick="orderProduct('Butter Croissant', 25000)">Order</button>
+
+      </div>
+
+      <div class="menu-card pastry">
+        <img src="Images/ccr.jpg" alt="Cinnamon Roll">
+        <h3>Coffee Cinnamon Roll</h3>
+        <p>Rp 28.000</p>
+        <button class="btn" onclick="orderProduct('Cinnamon Roll', 28000)">Order</button>
+
+      </div>
+
+      <div class="menu-card pastry">
+        <img src="Images/almondcroi.jpg" alt="Almond Croissant">
+        <h3>Almond Croissant</h3>
+        <p>Rp 28.000</p>
+        <button class="btn" onclick="orderProduct('Almond Croissant', 28000)">Order</button>
+
+      </div>
+
+      <!-- fill -->
+
+      <div class="menu-card coming-soon">
+        <img src="Images/quest" alt="???">
+        <h3>Coming soon</h3>
+        <p>Rp ???</p>
+        <a class="btn disabled">Coming soon</a>
+      </div>
+
+      <div class="menu-card coming-soon">
+        <img src="Images/quest" alt="???">
+        <h3>Coming soon</h3>
+        <p>Rp ???</p>
+        <a class="btn disabled">Coming soon</a>
+      </div>
+
+      <div class="menu-card coming-soon">
+        <img src="Images/quest" alt="???">
+        <h3>Coming soon</h3>
+        <p>Rp ???</p>
+        <a class="btn disabled">Coming soon</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 MR.COFFEE. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
